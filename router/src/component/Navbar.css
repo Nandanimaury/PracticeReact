@@ -1,0 +1,40 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #cfcdd3;
+  color: rgb(100, 81, 224);
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+    /* text-decoration: none; */
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: rgb(66, 56, 217);
+  font-size: 18px;
+  
+}
+
+.nav-links a:hover {
+  color: #d63840;
+}
+.college , .link{
+  text-decoration: none;
+  font-weight: 100;
+  margin: 20px;
+}
